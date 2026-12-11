@@ -3,3 +3,6 @@ Intro line from feature
 
 ## Setup
 pip install -r requirements.txt
+
+## Findings
+IT has the most employees
