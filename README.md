@@ -1,2 +1,11 @@
 # Week 1 Assessment
-Intro line changed on main
+Intro line from feature
+
+## Setup
+pip install -r requirements.txt
+
+## Findings
+IT has the most employees
+
+## Notes
+All tasks completed
